@@ -57,8 +57,8 @@ services:
       timeout: 5s
       retries: 10
   codex-proxy-rs:
-    # upstream: ghcr.io/zyycn/codex-proxy-rs:3.62.0
-    image: registry.lazycat.cloud/czyt/zyycn/codex-proxy-rs:de356c38659ea4bc
+    # upstream: ghcr.io/zyycn/codex-proxy-rs:3.63.0
+    image: registry.lazycat.cloud/czyt/zyycn/codex-proxy-rs:65c1d28e07f1715e
     user: "10001:10001"
     depends_on:
       - postgres
